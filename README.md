@@ -1,4 +1,5 @@
-Please know that original source is [namu.wiki](https://namu.wiki/w/Family%20Link/%EC%9A%B0%ED%9A%8C%20%EB%B0%A9%EB%B2%95/)
+Please know that original source is [namu.wiki](https://namu.wiki/w/Family%20Link/%EC%9A%B0%ED%9A%8C%20%EB%B0%A9%EB%B2%95/).
+Translated with AI!
 
 # Overview
 
